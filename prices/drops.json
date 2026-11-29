@@ -1,7 +1,7 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T14:43:32+09:00",
+  "generated_at": "2026-11-29T18:30:41+09:00",
   "as_of_date": "2026-11-29",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
