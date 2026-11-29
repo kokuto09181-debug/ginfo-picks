@@ -1,7 +1,7 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T18:30:41+09:00",
+  "generated_at": "2026-11-30T07:00:22+09:00",
   "as_of_date": "2026-11-29",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
@@ -17,10 +17,10 @@
     "rule": "観測点数3点以上・最新観測が直近3日以内・期間中央値比または初日比で5.0%以上低下"
   },
   "summary": {
-    "total_tracked_items": 918,
-    "true_price_drop_count": 135,
-    "official_priority_drop_count": 47,
-    "rebound_watch_count": 39
+    "total_tracked_items": 920,
+    "true_price_drop_count": 144,
+    "official_priority_drop_count": 49,
+    "rebound_watch_count": 38
   },
   "threads_weekly_seed": [
     {
@@ -6702,6 +6702,177 @@
       ]
     },
     {
+      "item_code": "biccamera:15210072",
+      "name": "BenQ｜ベンキュー 〔LEDモニターライト〕USB-C接続 ブラック ScreenBar Pro-B",
+      "shop_name": "楽天ビック(ビックカメラ×楽天)",
+      "genre": "モニターライト BenQ",
+      "category": "monitor",
+      "is_official_priority_shop": true,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.mk75z9e1.g00r7ldo.mk760ab0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4544438000790%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15210072%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/13756/00000014316983_a01.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 35
+      },
+      "min_price": 21070,
+      "max_price": 26482,
+      "median_price": 24350,
+      "start_price": 24350,
+      "latest_price": 21070,
+      "diff_from_median": -3280,
+      "pct_from_median": -13.5,
+      "diff_from_start": -3280,
+      "pct_from_start": -13.5,
+      "diff_from_prev": -3280,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 24350
+        },
+        {
+          "date": "2026-10-27",
+          "price": 24350
+        },
+        {
+          "date": "2026-10-28",
+          "price": 24350
+        },
+        {
+          "date": "2026-10-29",
+          "price": 24350
+        },
+        {
+          "date": "2026-10-30",
+          "price": 24350
+        },
+        {
+          "date": "2026-10-31",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-01",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-02",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-03",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-04",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-05",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-06",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-07",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-08",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-09",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-10",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-11",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-12",
+          "price": 23400
+        },
+        {
+          "date": "2026-11-13",
+          "price": 26000
+        },
+        {
+          "date": "2026-11-14",
+          "price": 26000
+        },
+        {
+          "date": "2026-11-15",
+          "price": 26482
+        },
+        {
+          "date": "2026-11-16",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-17",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-18",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-19",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-20",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-21",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-22",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-23",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-24",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-25",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-26",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-27",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-28",
+          "price": 24350
+        },
+        {
+          "date": "2026-11-29",
+          "price": 21070
+        }
+      ]
+    },
+    {
       "item_code": "biccamera:14492790",
       "name": "NuPhy｜ニューフィ キーボード Air75 V2(Wisteria・英語配列) ホワイト wa75v2i [有線・ワイヤレス /英語配列…",
       "shop_name": "楽天ビック(ビックカメラ×楽天)",
@@ -7521,6 +7692,177 @@
       ]
     },
     {
+      "item_code": "biccamera:15146542",
+      "name": "BenQ｜ベンキュー 〔LEDモニターライト〕USB-C＋USB-A接続 無線リモコン ダークグレー ScreenBar Halo 2",
+      "shop_name": "楽天ビック(ビックカメラ×楽天)",
+      "genre": "モニターライト BenQ",
+      "category": "monitor",
+      "is_official_priority_shop": true,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.mk75z9e1.g00r7ldo.mk760ab0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4544438000868%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15146542%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/12845/00000014126758_a01.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 35
+      },
+      "min_price": 29550,
+      "max_price": 38150,
+      "median_price": 32120,
+      "start_price": 32120,
+      "latest_price": 29550,
+      "diff_from_median": -2570,
+      "pct_from_median": -8.0,
+      "diff_from_start": -2570,
+      "pct_from_start": -8.0,
+      "diff_from_prev": -2570,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 32120
+        },
+        {
+          "date": "2026-10-27",
+          "price": 32120
+        },
+        {
+          "date": "2026-10-28",
+          "price": 32120
+        },
+        {
+          "date": "2026-10-29",
+          "price": 32120
+        },
+        {
+          "date": "2026-10-30",
+          "price": 32120
+        },
+        {
+          "date": "2026-10-31",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-01",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-02",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-03",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-04",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-05",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-06",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-07",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-08",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-09",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-10",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-11",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-12",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-13",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-14",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-15",
+          "price": 38150
+        },
+        {
+          "date": "2026-11-16",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-17",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-18",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-19",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-20",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-21",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-22",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-23",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-24",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-25",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-26",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-27",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-28",
+          "price": 32120
+        },
+        {
+          "date": "2026-11-29",
+          "price": 29550
+        }
+      ]
+    },
+    {
       "item_code": "biccamera:14650665",
       "name": "NuPhy｜ニューフィ キーボード Air96 V2(Moss軸・英語配列) グレー ga96v2m [有線・ワイヤレス /英語配列 /メカニ…",
       "shop_name": "楽天ビック(ビックカメラ×楽天)",
@@ -7638,9 +7980,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/10283/00000012920253_a01.jpg",
       "record_period": {
         "start_date": "2026-10-26",
-        "end_date": "2026-11-28",
-        "days": 34,
-        "observed_points": 25
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 26
       },
       "min_price": 26100,
       "max_price": 27570,
@@ -7754,6 +8096,10 @@
         },
         {
           "date": "2026-11-28",
+          "price": 26100
+        },
+        {
+          "date": "2026-11-29",
           "price": 26100
         }
       ]
@@ -9176,6 +9522,49 @@
       ]
     },
     {
+      "item_code": "nagomi-pharmacy:10026200",
+      "name": "ロジクール KX850CC MX MECHANICAL MINI ミニマリスト ワイヤレス メカニカル パフォーマンス キーボード 青軸 クリ…",
+      "shop_name": "天六なごみ楽天市場店",
+      "genre": "マウス・キーボード ロジクール MX",
+      "category": "keyboard",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00usmeo.mk75z38f.g00usmeo.mk7608b6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagomi-pharmacy%2Fnag0b1q578jd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnagomi-pharmacy%2Fi%2F10026200%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/nagomi-pharmacy/cabinet/rakuten1pic/systempic121/b0b1q578jd-00.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 3
+      },
+      "min_price": 19340,
+      "max_price": 27370,
+      "median_price": 27370,
+      "start_price": 27370,
+      "latest_price": 19340,
+      "diff_from_median": -8030,
+      "pct_from_median": -29.3,
+      "diff_from_start": -8030,
+      "pct_from_start": -29.3,
+      "diff_from_prev": -8030,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 27370
+        },
+        {
+          "date": "2026-10-27",
+          "price": 27370
+        },
+        {
+          "date": "2026-11-29",
+          "price": 19340
+        }
+      ]
+    },
+    {
       "item_code": "emuland-store:10523860",
       "name": "FLEXISPOT スタンディングデスク メーカー 電動式昇降デスク E8 高さ調節 人間工学 ゲーミングデスク パソコンデスク",
       "shop_name": "emuland",
@@ -9357,9 +9746,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/hauteproduit/cabinet/10872122/e2669f7c4231693.jpg",
       "record_period": {
         "start_date": "2026-10-30",
-        "end_date": "2026-11-28",
-        "days": 30,
-        "observed_points": 25
+        "end_date": "2026-11-29",
+        "days": 31,
+        "observed_points": 26
       },
       "min_price": 37450,
       "max_price": 52588,
@@ -9474,6 +9863,65 @@
         {
           "date": "2026-11-28",
           "price": 37450
+        },
+        {
+          "date": "2026-11-29",
+          "price": 37450
+        }
+      ]
+    },
+    {
+      "item_code": "2doriem:10433562",
+      "name": "ERGOTRON★エルゴトロン LX デスク モニターアーム シルバーアルミ色 34インチ3.2~11.3kgまで VESA規格対応 45-2…",
+      "shop_name": "ドリエム楽天市場店",
+      "genre": "モニターアーム エルゴトロン",
+      "category": "monitor",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00upswo.mk75z017.g00upswo.mk760cd6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F2doriem%2Fhkb00358rirc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F2doriem%2Fi%2F10433562%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/2doriem/cabinet/25041600-4/kb00358rirc.jpg",
+      "record_period": {
+        "start_date": "2026-10-27",
+        "end_date": "2026-11-29",
+        "days": 34,
+        "observed_points": 6
+      },
+      "min_price": 29205,
+      "max_price": 40541,
+      "median_price": 29205,
+      "start_price": 40541,
+      "latest_price": 29205,
+      "diff_from_median": 0,
+      "pct_from_median": 0.0,
+      "diff_from_start": -11336,
+      "pct_from_start": -28.0,
+      "diff_from_prev": 0,
+      "is_at_period_low": true,
+      "trend_type": "sustained_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-27",
+          "price": 40541
+        },
+        {
+          "date": "2026-10-28",
+          "price": 40541
+        },
+        {
+          "date": "2026-11-08",
+          "price": 29205
+        },
+        {
+          "date": "2026-11-10",
+          "price": 29205
+        },
+        {
+          "date": "2026-11-22",
+          "price": 29205
+        },
+        {
+          "date": "2026-11-29",
+          "price": 29205
         }
       ]
     },
@@ -9629,6 +10077,53 @@
       ]
     },
     {
+      "item_code": "2doriem:11228577",
+      "name": "REALFORCE★R3 キーボード ハイブリッド テンキーレス 45g 日本語配列 ホワイト R3HC21（良い）",
+      "shop_name": "ドリエム楽天市場店",
+      "genre": "キーボード REALFORCE",
+      "category": "keyboard",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00upswo.mk75z017.g00upswo.mk760cd6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F2doriem%2Fkb09j8549pl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F2doriem%2Fi%2F11228577%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/2doriem/cabinet/25050801-1/kb09j8549pl.jpg",
+      "record_period": {
+        "start_date": "2026-10-28",
+        "end_date": "2026-11-29",
+        "days": 33,
+        "observed_points": 4
+      },
+      "min_price": 32760,
+      "max_price": 44811,
+      "median_price": 32760,
+      "start_price": 44811,
+      "latest_price": 32760,
+      "diff_from_median": 0,
+      "pct_from_median": 0.0,
+      "diff_from_start": -12051,
+      "pct_from_start": -26.9,
+      "diff_from_prev": 0,
+      "is_at_period_low": true,
+      "trend_type": "sustained_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-28",
+          "price": 44811
+        },
+        {
+          "date": "2026-11-07",
+          "price": 32760
+        },
+        {
+          "date": "2026-11-22",
+          "price": 32760
+        },
+        {
+          "date": "2026-11-29",
+          "price": 32760
+        }
+      ]
+    },
+    {
       "item_code": "homarina:10073241",
       "name": "スチールケース(Steelcase) Series1 シリーズ1 オフィスチェア ゲーミングチェア Graphite メッシュ エアポケット…",
       "shop_name": "HOMARINA 楽天市場店",
@@ -9639,9 +10134,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/homarina/cabinet/g/24/e9ep8opf33-1.jpg",
       "record_period": {
         "start_date": "2026-10-26",
-        "end_date": "2026-11-28",
-        "days": 34,
-        "observed_points": 20
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 21
       },
       "min_price": 76825,
       "max_price": 103017,
@@ -9652,9 +10147,9 @@
       "pct_from_median": -24.9,
       "diff_from_start": -26192,
       "pct_from_start": -25.4,
-      "diff_from_prev": -25442,
+      "diff_from_prev": 0,
       "is_at_period_low": true,
-      "trend_type": "fresh_drop",
+      "trend_type": "sustained_drop",
       "is_true_price_drop": true,
       "snapshots": [
         {
@@ -9735,6 +10230,10 @@
         },
         {
           "date": "2026-11-28",
+          "price": 76825
+        },
+        {
+          "date": "2026-11-29",
           "price": 76825
         }
       ]
@@ -12449,6 +12948,157 @@
       ]
     },
     {
+      "item_code": "kitcut-ps:10135754",
+      "name": "Keychron Q0 Max QMK カーボンブラック カスタムテンキー 有線 / 2.4GHz / Bluetooth ワイヤレス 両対応…",
+      "shop_name": "Premium Selection 楽天市場店",
+      "genre": "キーボード Keychron",
+      "category": "keyboard",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rwh8o.mk75zab8.g00rwh8o.mk760573/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitcut-ps%2F526733%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitcut-ps%2Fi%2F10135754%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitcut-ps/cabinet/item/163/p-299233.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 30
+      },
+      "min_price": 19976,
+      "max_price": 24970,
+      "median_price": 24970,
+      "start_price": 24970,
+      "latest_price": 19976,
+      "diff_from_median": -4994,
+      "pct_from_median": -20.0,
+      "diff_from_start": -4994,
+      "pct_from_start": -20.0,
+      "diff_from_prev": -4994,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 24970
+        },
+        {
+          "date": "2026-10-27",
+          "price": 24970
+        },
+        {
+          "date": "2026-10-29",
+          "price": 24970
+        },
+        {
+          "date": "2026-10-30",
+          "price": 24970
+        },
+        {
+          "date": "2026-10-31",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-01",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-02",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-03",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-04",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-06",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-07",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-08",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-09",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-10",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-11",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-12",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-13",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-14",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-15",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-16",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-17",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-18",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-20",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-21",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-22",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-23",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-24",
+          "price": 22470
+        },
+        {
+          "date": "2026-11-25",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-26",
+          "price": 24970
+        },
+        {
+          "date": "2026-11-29",
+          "price": 19976
+        }
+      ]
+    },
+    {
       "item_code": "kitcut-ps:10140678",
       "name": "Keychron K10 Max QMK Mac英語配列 有線 / Bluetooth ワイヤレス両対応 テンキー付き ホットスワップ 赤軸…",
       "shop_name": "Premium Selection 楽天市場店",
@@ -13516,9 +14166,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitcut-ps/cabinet/item/136/p-324105.jpg",
       "record_period": {
         "start_date": "2026-10-26",
-        "end_date": "2026-11-28",
-        "days": 34,
-        "observed_points": 20
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 21
       },
       "min_price": 12760,
       "max_price": 15950,
@@ -13612,6 +14262,10 @@
         },
         {
           "date": "2026-11-28",
+          "price": 12760
+        },
+        {
+          "date": "2026-11-29",
           "price": 12760
         }
       ]
@@ -14064,9 +14718,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kokolohas-style/cabinet/item70/020240706073658.jpg",
       "record_period": {
         "start_date": "2026-10-28",
-        "end_date": "2026-11-28",
-        "days": 32,
-        "observed_points": 22
+        "end_date": "2026-11-29",
+        "days": 33,
+        "observed_points": 23
       },
       "min_price": 20139,
       "max_price": 24526,
@@ -14168,6 +14822,10 @@
         },
         {
           "date": "2026-11-28",
+          "price": 20139
+        },
+        {
+          "date": "2026-11-29",
           "price": 20139
         }
       ]
@@ -14392,9 +15050,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sproutsllc/cabinet/n20260602022553/b0g5mlqfm7-1.jpg",
       "record_period": {
         "start_date": "2026-11-06",
-        "end_date": "2026-11-28",
-        "days": 23,
-        "observed_points": 7
+        "end_date": "2026-11-29",
+        "days": 24,
+        "observed_points": 8
       },
       "min_price": 120894,
       "max_price": 145198,
@@ -14405,9 +15063,9 @@
       "pct_from_median": -15.9,
       "diff_from_start": -24304,
       "pct_from_start": -16.7,
-      "diff_from_prev": -22840,
+      "diff_from_prev": 0,
       "is_at_period_low": true,
-      "trend_type": "fresh_drop",
+      "trend_type": "sustained_drop",
       "is_true_price_drop": true,
       "snapshots": [
         {
@@ -14437,6 +15095,340 @@
         {
           "date": "2026-11-28",
           "price": 120894
+        },
+        {
+          "date": "2026-11-29",
+          "price": 120894
+        }
+      ]
+    },
+    {
+      "item_code": "jism:13885806",
+      "name": "ソニー ノイズキャンセリング機能搭載Bluetooth対応ダイナミック密閉型ヘッドホン(プラチナシルバー) WH-1000XM5S SONY…",
+      "shop_name": "Joshin web 家電とPCの大型専門店",
+      "genre": "ヘッドホン ノイズキャンセリング",
+      "category": "audio",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.mk75zd2a.g00pukwo.mk7603bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4548736132573-35-37496-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13885806%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1779/4548736132573.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 32
+      },
+      "min_price": 42743,
+      "max_price": 56100,
+      "median_price": 50490,
+      "start_price": 51000,
+      "latest_price": 42743,
+      "diff_from_median": -7747,
+      "pct_from_median": -15.3,
+      "diff_from_start": -8257,
+      "pct_from_start": -16.2,
+      "diff_from_prev": -2697,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-27",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-28",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-29",
+          "price": 56100
+        },
+        {
+          "date": "2026-10-30",
+          "price": 56100
+        },
+        {
+          "date": "2026-10-31",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-01",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-02",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-03",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-04",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-06",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-07",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-08",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-09",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-10",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-11",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-12",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-13",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-14",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-15",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-16",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-17",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-18",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-19",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-20",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-21",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-22",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-23",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-24",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-25",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-26",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-29",
+          "price": 42743
+        }
+      ]
+    },
+    {
+      "item_code": "r-kojima:11276175",
+      "name": "ソニー SONY ワイヤレスヘッドホン ノイズキャンセリング対応 リモコン・マイク対応 プラチナシルバー WH-1000XM5SM",
+      "shop_name": "コジマ楽天市場店",
+      "genre": "ヘッドホン ノイズキャンセリング",
+      "category": "audio",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.mk75z269.g00r8mvo.mk76004c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4548736132573%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11276175%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000600/4548736132573_1.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 35
+      },
+      "min_price": 42743,
+      "max_price": 56100,
+      "median_price": 50490,
+      "start_price": 51000,
+      "latest_price": 42743,
+      "diff_from_median": -7747,
+      "pct_from_median": -15.3,
+      "diff_from_start": -8257,
+      "pct_from_start": -16.2,
+      "diff_from_prev": -2697,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-27",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-28",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-29",
+          "price": 51000
+        },
+        {
+          "date": "2026-10-30",
+          "price": 56100
+        },
+        {
+          "date": "2026-10-31",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-01",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-02",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-03",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-04",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-05",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-06",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-07",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-08",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-09",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-10",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-11",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-12",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-13",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-14",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-15",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-16",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-17",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-18",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-19",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-20",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-21",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-22",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-23",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-24",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-25",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-26",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-27",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-28",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-29",
+          "price": 42743
         }
       ]
     },
@@ -15388,9 +16380,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/konanonline/cabinet/root_sniper_folder/sniper_folder_00173/imgrc0379572907.jpg",
       "record_period": {
         "start_date": "2026-11-04",
-        "end_date": "2026-11-28",
-        "days": 25,
-        "observed_points": 17
+        "end_date": "2026-11-29",
+        "days": 26,
+        "observed_points": 18
       },
       "min_price": 23989,
       "max_price": 27400,
@@ -15473,6 +16465,81 @@
         {
           "date": "2026-11-28",
           "price": 23989
+        },
+        {
+          "date": "2026-11-29",
+          "price": 23989
+        }
+      ]
+    },
+    {
+      "item_code": "konanonline:10431116",
+      "name": "NuPhy Node75 JIS ロープロファイル ワイヤレス メカニカルキーボード 日本語配列",
+      "shop_name": "湖南オンライン",
+      "genre": "キーボード NuPhy",
+      "category": "keyboard",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uisuo.mk75zc41.g00uisuo.mk7604e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonanonline%2Fsnpr-0hkt2gzcz%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonanonline%2Fi%2F10431116%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/konanonline/cabinet/root_sniper_folder/sniper_folder_00033/imgrc0379600976.jpg",
+      "record_period": {
+        "start_date": "2026-11-05",
+        "end_date": "2026-11-29",
+        "days": 25,
+        "observed_points": 10
+      },
+      "min_price": 24095,
+      "max_price": 27400,
+      "median_price": 25748,
+      "start_price": 27400,
+      "latest_price": 24095,
+      "diff_from_median": -1653,
+      "pct_from_median": -6.4,
+      "diff_from_start": -3305,
+      "pct_from_start": -12.1,
+      "diff_from_prev": 0,
+      "is_at_period_low": true,
+      "trend_type": "sustained_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-11-05",
+          "price": 27400
+        },
+        {
+          "date": "2026-11-07",
+          "price": 27400
+        },
+        {
+          "date": "2026-11-08",
+          "price": 27400
+        },
+        {
+          "date": "2026-11-10",
+          "price": 27400
+        },
+        {
+          "date": "2026-11-11",
+          "price": 27400
+        },
+        {
+          "date": "2026-11-20",
+          "price": 24095
+        },
+        {
+          "date": "2026-11-21",
+          "price": 24095
+        },
+        {
+          "date": "2026-11-23",
+          "price": 24095
+        },
+        {
+          "date": "2026-11-24",
+          "price": 24095
+        },
+        {
+          "date": "2026-11-29",
+          "price": 24095
         }
       ]
     },
@@ -16248,336 +17315,6 @@
         {
           "date": "2026-11-18",
           "price": 45440
-        },
-        {
-          "date": "2026-11-19",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-20",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-21",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-22",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-23",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-24",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-25",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-26",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-27",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-28",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-29",
-          "price": 45440
-        }
-      ]
-    },
-    {
-      "item_code": "jism:13885806",
-      "name": "ソニー ノイズキャンセリング機能搭載Bluetooth対応ダイナミック密閉型ヘッドホン(プラチナシルバー) WH-1000XM5S SONY…",
-      "shop_name": "Joshin web 家電とPCの大型専門店",
-      "genre": "ヘッドホン ノイズキャンセリング",
-      "category": "audio",
-      "is_official_priority_shop": false,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.mk75zd2a.g00pukwo.mk7603bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4548736132573-35-37496-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13885806%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1779/4548736132573.jpg",
-      "record_period": {
-        "start_date": "2026-10-26",
-        "end_date": "2026-11-29",
-        "days": 35,
-        "observed_points": 32
-      },
-      "min_price": 45440,
-      "max_price": 56100,
-      "median_price": 50490,
-      "start_price": 51000,
-      "latest_price": 45440,
-      "diff_from_median": -5050,
-      "pct_from_median": -10.0,
-      "diff_from_start": -5560,
-      "pct_from_start": -10.9,
-      "diff_from_prev": 0,
-      "is_at_period_low": true,
-      "trend_type": "sustained_drop",
-      "is_true_price_drop": true,
-      "snapshots": [
-        {
-          "date": "2026-10-26",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-27",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-28",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-29",
-          "price": 56100
-        },
-        {
-          "date": "2026-10-30",
-          "price": 56100
-        },
-        {
-          "date": "2026-10-31",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-01",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-02",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-03",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-04",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-06",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-07",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-08",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-09",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-10",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-11",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-12",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-13",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-14",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-15",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-16",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-17",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-18",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-19",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-20",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-21",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-22",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-23",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-24",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-25",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-26",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-29",
-          "price": 45440
-        }
-      ]
-    },
-    {
-      "item_code": "r-kojima:11276175",
-      "name": "ソニー SONY ワイヤレスヘッドホン ノイズキャンセリング対応 リモコン・マイク対応 プラチナシルバー WH-1000XM5SM",
-      "shop_name": "コジマ楽天市場店",
-      "genre": "ヘッドホン ノイズキャンセリング",
-      "category": "audio",
-      "is_official_priority_shop": false,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r8mvo.mk75z269.g00r8mvo.mk76004c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4548736132573%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr-kojima%2Fi%2F11276175%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000600/4548736132573_1.jpg",
-      "record_period": {
-        "start_date": "2026-10-26",
-        "end_date": "2026-11-29",
-        "days": 35,
-        "observed_points": 35
-      },
-      "min_price": 45440,
-      "max_price": 56100,
-      "median_price": 50490,
-      "start_price": 51000,
-      "latest_price": 45440,
-      "diff_from_median": -5050,
-      "pct_from_median": -10.0,
-      "diff_from_start": -5560,
-      "pct_from_start": -10.9,
-      "diff_from_prev": 0,
-      "is_at_period_low": true,
-      "trend_type": "sustained_drop",
-      "is_true_price_drop": true,
-      "snapshots": [
-        {
-          "date": "2026-10-26",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-27",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-28",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-29",
-          "price": 51000
-        },
-        {
-          "date": "2026-10-30",
-          "price": 56100
-        },
-        {
-          "date": "2026-10-31",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-01",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-02",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-03",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-04",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-05",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-06",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-07",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-08",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-09",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-10",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-11",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-12",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-13",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-14",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-15",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-16",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-17",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-18",
-          "price": 50490
         },
         {
           "date": "2026-11-19",
@@ -19063,17 +19800,17 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/janpara/cabinet/itemimg_tempostar/shop230_43/221044987-230_1.jpg",
       "record_period": {
         "start_date": "2026-11-03",
-        "end_date": "2026-11-27",
-        "days": 25,
-        "observed_points": 4
+        "end_date": "2026-11-29",
+        "days": 27,
+        "observed_points": 5
       },
       "min_price": 11980,
       "max_price": 12980,
-      "median_price": 12480,
+      "median_price": 11980,
       "start_price": 12980,
       "latest_price": 11980,
-      "diff_from_median": -500,
-      "pct_from_median": -4.0,
+      "diff_from_median": 0,
+      "pct_from_median": 0.0,
       "diff_from_start": -1000,
       "pct_from_start": -7.7,
       "diff_from_prev": 0,
@@ -19095,6 +19832,10 @@
         },
         {
           "date": "2026-11-27",
+          "price": 11980
+        },
+        {
+          "date": "2026-11-29",
           "price": 11980
         }
       ]
@@ -19183,6 +19924,177 @@
         {
           "date": "2026-11-29",
           "price": 95453
+        }
+      ]
+    },
+    {
+      "item_code": "jism:13885805",
+      "name": "ソニー ノイズキャンセリング機能搭載Bluetooth対応ダイナミック密閉型ヘッドホン(ブラック) WH-1000XM5B SONY 1000…",
+      "shop_name": "Joshin web 家電とPCの大型専門店",
+      "genre": "ヘッドホン ノイズキャンセリング",
+      "category": "audio",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pukwo.mk75zd2a.g00pukwo.mk7603bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4548736132566-35-37494-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13885805%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/1779/4548736132566.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 35
+      },
+      "min_price": 42743,
+      "max_price": 56100,
+      "median_price": 45900,
+      "start_price": 45900,
+      "latest_price": 42743,
+      "diff_from_median": -3157,
+      "pct_from_median": -6.9,
+      "diff_from_start": -3157,
+      "pct_from_start": -6.9,
+      "diff_from_prev": -2697,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 45900
+        },
+        {
+          "date": "2026-10-27",
+          "price": 45900
+        },
+        {
+          "date": "2026-10-28",
+          "price": 45900
+        },
+        {
+          "date": "2026-10-29",
+          "price": 56100
+        },
+        {
+          "date": "2026-10-30",
+          "price": 56100
+        },
+        {
+          "date": "2026-10-31",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-01",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-02",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-03",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-04",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-05",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-06",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-07",
+          "price": 56100
+        },
+        {
+          "date": "2026-11-08",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-09",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-10",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-11",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-12",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-13",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-14",
+          "price": 50490
+        },
+        {
+          "date": "2026-11-15",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-16",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-17",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-18",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-19",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-20",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-21",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-22",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-23",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-24",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-25",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-26",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-27",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-28",
+          "price": 45440
+        },
+        {
+          "date": "2026-11-29",
+          "price": 42743
         }
       ]
     },
@@ -19368,9 +20280,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kyomarche827/cabinet/g/10/e9ep8i3j7j.jpg",
       "record_period": {
         "start_date": "2026-10-26",
-        "end_date": "2026-11-28",
-        "days": 34,
-        "observed_points": 34
+        "end_date": "2026-11-29",
+        "days": 35,
+        "observed_points": 35
       },
       "min_price": 78582,
       "max_price": 104676,
@@ -19381,9 +20293,9 @@
       "pct_from_median": -6.2,
       "diff_from_start": -5219,
       "pct_from_start": -6.2,
-      "diff_from_prev": -26094,
+      "diff_from_prev": 0,
       "is_at_period_low": true,
-      "trend_type": "fresh_drop",
+      "trend_type": "sustained_drop",
       "is_true_price_drop": true,
       "snapshots": [
         {
@@ -19520,6 +20432,57 @@
         },
         {
           "date": "2026-11-28",
+          "price": 78582
+        },
+        {
+          "date": "2026-11-29",
+          "price": 78582
+        }
+      ]
+    },
+    {
+      "item_code": "myr2026:10045118",
+      "name": "スチールケース(Steelcase) Series1 シリーズ1 オフィスチェア ゲーミングチェア Licorice シーガルフレーム メッシ…",
+      "shop_name": "マイアール",
+      "genre": "チェア スチールケース",
+      "category": "chair",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uwgfo.mk75z16d.g00uwgfo.mk76008f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyr2026%2Fgr-e9ep8i3j7j%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmyr2026%2Fi%2F10045118%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/myr2026/cabinet/g/22/e9ep8i3j7j-1.jpg",
+      "record_period": {
+        "start_date": "2026-11-11",
+        "end_date": "2026-11-29",
+        "days": 19,
+        "observed_points": 4
+      },
+      "min_price": 78582,
+      "max_price": 104676,
+      "median_price": 83801,
+      "start_price": 83801,
+      "latest_price": 78582,
+      "diff_from_median": -5219,
+      "pct_from_median": -6.2,
+      "diff_from_start": -5219,
+      "pct_from_start": -6.2,
+      "diff_from_prev": -26094,
+      "is_at_period_low": true,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-11-11",
+          "price": 83801
+        },
+        {
+          "date": "2026-11-12",
+          "price": 83801
+        },
+        {
+          "date": "2026-11-22",
+          "price": 104676
+        },
+        {
+          "date": "2026-11-29",
           "price": 78582
         }
       ]
@@ -23544,9 +24507,9 @@
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/keychron/cabinet/13467199/imgrc0114168877.jpg",
       "record_period": {
         "start_date": "2026-10-29",
-        "end_date": "2026-11-28",
-        "days": 31,
-        "observed_points": 17
+        "end_date": "2026-11-29",
+        "days": 32,
+        "observed_points": 18
       },
       "min_price": 16923,
       "max_price": 19910,
@@ -23628,6 +24591,10 @@
         },
         {
           "date": "2026-11-28",
+          "price": 19910
+        },
+        {
+          "date": "2026-11-29",
           "price": 19910
         }
       ]
