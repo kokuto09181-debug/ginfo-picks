@@ -1,11 +1,11 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T07:00:52+09:00",
-  "as_of_date": "2026-11-30",
+  "generated_at": "2026-12-01T13:45:40+09:00",
+  "as_of_date": "2026-12-01",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
-    "period": "2026-10-26〜2026-11-30",
+    "period": "2026-10-26〜2026-12-01",
     "sampling_rule": "1商品・1日あたり1点（同日に複数回取得した場合は低い方の記録価格を採用）",
     "exclusions": "送料・ポイント還元・割引特典・在庫変動は集計対象外",
     "verification_note": "記載価格は各記録日時点の数値です。最新の販売価格・送料・在庫・仕様は各商品ページで確認してください。"
@@ -17,8 +17,8 @@
     "rule": "観測点数3点以上・最新観測が直近3日以内・期間中央値比または初日比で5.0%以上低下"
   },
   "summary": {
-    "total_tracked_items": 931,
-    "true_price_drop_count": 145,
+    "total_tracked_items": 968,
+    "true_price_drop_count": 144,
     "official_priority_drop_count": 47,
     "rebound_watch_count": 40
   },
@@ -9055,61 +9055,6 @@
         {
           "date": "2026-11-30",
           "price": 10329
-        }
-      ]
-    },
-    {
-      "item_code": "torimashouten:10067920",
-      "name": "東プレ REALFORCE SA R2 テンキーレス 静音/APC機能付き 日本語 静電容量無接点方式 USB 荷重30g 昇華印刷(墨) か…",
-      "shop_name": "とりま商店",
-      "genre": "キーボード REALFORCE",
-      "category": "keyboard",
-      "is_official_priority_shop": false,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00umz9o.mk75z2ec.g00umz9o.mk7605a2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftorimashouten%2Fb07b3xwfzm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftorimashouten%2Fi%2F10067920%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/torimashouten/cabinet/skypiea/skypiea_0014/b07b3xwfzm_1.jpg",
-      "record_period": {
-        "start_date": "2026-10-27",
-        "end_date": "2026-11-27",
-        "days": 32,
-        "observed_points": 6
-      },
-      "min_price": 24520,
-      "max_price": 41680,
-      "median_price": 41530,
-      "start_price": 41680,
-      "latest_price": 24520,
-      "diff_from_median": -17010,
-      "pct_from_median": -41.0,
-      "diff_from_start": -17160,
-      "pct_from_start": -41.2,
-      "diff_from_prev": -17010,
-      "is_at_period_low": true,
-      "trend_type": "fresh_drop",
-      "is_true_price_drop": true,
-      "snapshots": [
-        {
-          "date": "2026-10-27",
-          "price": 41680
-        },
-        {
-          "date": "2026-10-28",
-          "price": 41680
-        },
-        {
-          "date": "2026-11-10",
-          "price": 41530
-        },
-        {
-          "date": "2026-11-14",
-          "price": 41530
-        },
-        {
-          "date": "2026-11-19",
-          "price": 41530
-        },
-        {
-          "date": "2026-11-27",
-          "price": 24520
         }
       ]
     },
