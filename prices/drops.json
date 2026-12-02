@@ -1,11 +1,11 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T12:37:45+09:00",
-  "as_of_date": "2026-12-01",
+  "generated_at": "2026-12-02T13:07:15+09:00",
+  "as_of_date": "2026-12-02",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
-    "period": "2026-10-26〜2026-12-01",
+    "period": "2026-10-26〜2026-12-02",
     "sampling_rule": "1商品・1日あたり1点（同日に複数回取得した場合は低い方の記録価格を採用）",
     "exclusions": "送料・ポイント還元・割引特典・在庫変動は集計対象外",
     "verification_note": "記載価格は各記録日時点の数値です。最新の販売価格・送料・在庫・仕様は各商品ページで確認してください。"
@@ -17,8 +17,8 @@
     "rule": "観測点数3点以上・最新観測が直近3日以内・期間中央値比または初日比で5.0%以上低下"
   },
   "summary": {
-    "total_tracked_items": 974,
-    "true_price_drop_count": 154,
+    "total_tracked_items": 975,
+    "true_price_drop_count": 151,
     "official_priority_drop_count": 45,
     "rebound_watch_count": 42
   },
@@ -9694,157 +9694,6 @@
       ]
     },
     {
-      "item_code": "dtc:13007095",
-      "name": "SONY(ソニー) ブルートゥースヘッドホン ブラック WH-1000XM5BM ［リモコン・マイク対応 /Bluetooth /ハイレゾ対応…",
-      "shop_name": "ソフマップ楽天市場店",
-      "genre": "ヘッドホン ノイズキャンセリング",
-      "category": "audio",
-      "is_official_priority_shop": false,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pyd1o.mk75zbfd.g00pyd1o.mk76069f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736132566%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13007095%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/dtc/cabinet/mc3964/1982305.jpg",
-      "record_period": {
-        "start_date": "2026-10-30",
-        "end_date": "2026-11-28",
-        "days": 30,
-        "observed_points": 30
-      },
-      "min_price": 40890,
-      "max_price": 56100,
-      "median_price": 45440,
-      "start_price": 56100,
-      "latest_price": 40890,
-      "diff_from_median": -4550,
-      "pct_from_median": -10.0,
-      "diff_from_start": -15210,
-      "pct_from_start": -27.1,
-      "diff_from_prev": -4550,
-      "is_at_period_low": true,
-      "trend_type": "fresh_drop",
-      "is_true_price_drop": true,
-      "snapshots": [
-        {
-          "date": "2026-10-30",
-          "price": 56100
-        },
-        {
-          "date": "2026-10-31",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-01",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-02",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-03",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-04",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-05",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-06",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-07",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-08",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-09",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-10",
-          "price": 45441
-        },
-        {
-          "date": "2026-11-11",
-          "price": 45441
-        },
-        {
-          "date": "2026-11-12",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-13",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-14",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-15",
-          "price": 45441
-        },
-        {
-          "date": "2026-11-16",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-17",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-18",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-19",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-20",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-21",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-22",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-23",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-24",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-25",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-26",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-27",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-28",
-          "price": 40890
-        }
-      ]
-    },
-    {
       "item_code": "2doriem:11228577",
       "name": "REALFORCE★R3 キーボード ハイブリッド テンキーレス 45g 日本語配列 ホワイト R3HC21（良い）",
       "shop_name": "ドリエム楽天市場店",
@@ -12808,49 +12657,6 @@
         {
           "date": "2026-12-01",
           "price": 102280
-        }
-      ]
-    },
-    {
-      "item_code": "naturestock:10011890",
-      "name": "ロジクール MX ANYWHERE 3 ワイヤレス モバイルマウス MX1700GR Unifying Bluetooth 高速スクロールホイー",
-      "shop_name": "NATURE STOCK",
-      "genre": "マウス・キーボード ロジクール MX",
-      "category": "keyboard",
-      "is_official_priority_shop": false,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uw8wo.mk75zf63.g00uw8wo.mk760fe9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturestock%2Faj4801f4154acf2a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturestock%2Fi%2F10011890%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/naturestock/cabinet/onesell014/aj4801f4154acf2a_0.jpg",
-      "record_period": {
-        "start_date": "2026-11-11",
-        "end_date": "2026-11-28",
-        "days": 18,
-        "observed_points": 3
-      },
-      "min_price": 16622,
-      "max_price": 21163,
-      "median_price": 20212,
-      "start_price": 21163,
-      "latest_price": 16622,
-      "diff_from_median": -3590,
-      "pct_from_median": -17.8,
-      "diff_from_start": -4541,
-      "pct_from_start": -21.5,
-      "diff_from_prev": -3590,
-      "is_at_period_low": true,
-      "trend_type": "fresh_drop",
-      "is_true_price_drop": true,
-      "snapshots": [
-        {
-          "date": "2026-11-11",
-          "price": 21163
-        },
-        {
-          "date": "2026-11-15",
-          "price": 20212
-        },
-        {
-          "date": "2026-11-28",
-          "price": 16622
         }
       ]
     },
@@ -18255,169 +18061,6 @@
         {
           "date": "2026-12-01",
           "price": 45440
-        }
-      ]
-    },
-    {
-      "item_code": "akibamac:12530615",
-      "name": "SONY(ソニー) ブルートゥースヘッドホン ブラック WH-1000XM5BM ［リモコン・マイク対応 /Bluetooth /ハイレゾ対応…",
-      "shop_name": "ソフマップ デジタルコレクション",
-      "genre": "ヘッドホン ノイズキャンセリング",
-      "category": "audio",
-      "is_official_priority_shop": false,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q37io.mk75zf2a.g00q37io.mk760c9e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakibamac%2F4548736132566%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakibamac%2Fi%2F12530615%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/akibamac/cabinet/mc3964/1982305.jpg",
-      "record_period": {
-        "start_date": "2026-10-26",
-        "end_date": "2026-11-28",
-        "days": 34,
-        "observed_points": 33
-      },
-      "min_price": 40890,
-      "max_price": 56100,
-      "median_price": 45441,
-      "start_price": 45900,
-      "latest_price": 40890,
-      "diff_from_median": -4551,
-      "pct_from_median": -10.0,
-      "diff_from_start": -5010,
-      "pct_from_start": -10.9,
-      "diff_from_prev": -4550,
-      "is_at_period_low": true,
-      "trend_type": "fresh_drop",
-      "is_true_price_drop": true,
-      "snapshots": [
-        {
-          "date": "2026-10-26",
-          "price": 45900
-        },
-        {
-          "date": "2026-10-27",
-          "price": 45900
-        },
-        {
-          "date": "2026-10-28",
-          "price": 45900
-        },
-        {
-          "date": "2026-10-29",
-          "price": 45900
-        },
-        {
-          "date": "2026-10-30",
-          "price": 56100
-        },
-        {
-          "date": "2026-10-31",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-01",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-02",
-          "price": 56100
-        },
-        {
-          "date": "2026-11-03",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-04",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-05",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-06",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-07",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-08",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-09",
-          "price": 50490
-        },
-        {
-          "date": "2026-11-10",
-          "price": 45441
-        },
-        {
-          "date": "2026-11-11",
-          "price": 45441
-        },
-        {
-          "date": "2026-11-12",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-13",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-14",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-15",
-          "price": 45441
-        },
-        {
-          "date": "2026-11-16",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-17",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-18",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-19",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-20",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-21",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-22",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-23",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-24",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-25",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-26",
-          "price": 45440
-        },
-        {
-          "date": "2026-11-28",
-          "price": 40890
         }
       ]
     },
