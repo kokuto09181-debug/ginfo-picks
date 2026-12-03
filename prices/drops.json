@@ -1,7 +1,7 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T07:00:22+09:00",
+  "generated_at": "2026-12-03T18:30:23+09:00",
   "as_of_date": "2026-12-03",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
@@ -17,7 +17,7 @@
     "rule": "観測点数3点以上・最新観測が直近3日以内・期間中央値比または初日比で5.0%以上低下"
   },
   "summary": {
-    "total_tracked_items": 983,
+    "total_tracked_items": 1388,
     "true_price_drop_count": 148,
     "official_priority_drop_count": 47,
     "rebound_watch_count": 39
@@ -1809,7 +1809,7 @@
     },
     {
       "item_code": "loctek:10000233",
-      "name": "デスク 昇降 高さ調節 昇降デスク 昇降式デスク 電動 FlexiSpot ew8 スタンディングデスク 学習机 シンプル 立ち机 昇降デスク…",
+      "name": "デスク 昇降 【組立設置対応】 高さ調節 昇降デスク 昇降式デスク 電動 FlexiSpot ew8 スタンディングデスク 学習机 シンプル…",
       "shop_name": "FlexiSpot楽天市場店",
       "genre": "昇降デスク FlexiSpot",
       "category": "desk",
@@ -1996,7 +1996,7 @@
     },
     {
       "item_code": "chairshop:10000386",
-      "name": "アーロンチェア リマスタード ミディアムBサイズ ミネラルフレーム/ポリッシュドベース/DC1キャスター/前傾チルト/フルアジャスタブルアーム…",
+      "name": "【人気のアーロンチェア】アーロンチェア リマスタード ミディアムBサイズ ミネラルフレーム/ポリッシュドベース/DC1キャスター/前傾チルト/…",
       "shop_name": "アーロンチェア by THE CHAIR SHOP",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -2676,7 +2676,7 @@
     },
     {
       "item_code": "chairshop:10000387",
-      "name": "アーロンチェア リマスタード ミディアムBサイズ ミネラルフレーム/ミネラルドベース/DC1キャスター/前傾チルト/フルアジャスタブルアーム/…",
+      "name": "【人気のホワイト系】アーロンチェア リマスタード ミディアムBサイズ ミネラルフレーム/ミネラルドベース/DC1キャスター/前傾チルト/フルア…",
       "shop_name": "アーロンチェア by THE CHAIR SHOP",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -3050,7 +3050,7 @@
     },
     {
       "item_code": "chairshop:10000373",
-      "name": "アーロンチェア リマスタード ミディアムBサイズ ミネラルフレーム/ミネラルドベース/カーペット用BBキャスター/前傾チルト/フルアジャスタブ…",
+      "name": "【即納在庫：人気のホワイト系】アーロンチェア リマスタード ミディアムBサイズ ミネラルフレーム/ミネラルドベース/カーペット用BBキャスター…",
       "shop_name": "アーロンチェア by THE CHAIR SHOP",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -3237,7 +3237,7 @@
     },
     {
       "item_code": "chairshop:10000375",
-      "name": "アーロンチェア リマスタード スモールAサイズ ミネラルフレーム/ミネラルドベース/カーペット用BBキャスター/前傾チルト/フルアジャスタブル…",
+      "name": "【人気のホワイト系】アーロンチェア リマスタード スモールAサイズ ミネラルフレーム/ミネラルドベース/カーペット用BBキャスター/前傾チルト…",
       "shop_name": "アーロンチェア by THE CHAIR SHOP",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -3985,7 +3985,7 @@
     },
     {
       "item_code": "chairshop:10000371",
-      "name": "アーロンチェア リマスタード スモールAサイズ/グラファイトフレーム/グラファイトベース/カーペット用BBキャスター/前傾チルト/フルアジャス…",
+      "name": "【人気の製品】アーロンチェア リマスタード スモールAサイズ/グラファイトフレーム/グラファイトベース/カーペット用BBキャスター/前傾チルト…",
       "shop_name": "アーロンチェア by THE CHAIR SHOP",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -4359,7 +4359,7 @@
     },
     {
       "item_code": "of9:10006097",
-      "name": "BLACK FRIDAY SALE Herman Miller ハーマンミラー アーロンチェア リマスタード A B C サイズ グラファイト…",
+      "name": "BLACK FRIDAY SALE 25%OFF 【正規12年保証 / 即納在庫有】Herman Miller ハーマンミラー アーロンチェア…",
       "shop_name": "WORKAHOLIC store",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -4546,7 +4546,7 @@
     },
     {
       "item_code": "of9:10006317",
-      "name": "BLACK FRIDAY SALE 《正規店 メーカー保証対応可 梱包材回収 P5倍》ハーマンミラー セイルチェア フルアジャスタブルアーム／…",
+      "name": "BLACK FRIDAY SALE 25%OFF 【各カラー選択可能・受注生産仕様】《正規店 メーカー保証対応可 梱包材回収 P5倍》ハーマン…",
       "shop_name": "WORKAHOLIC store",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -4733,7 +4733,7 @@
     },
     {
       "item_code": "chairshop:10000027",
-      "name": "ハーマンミラー セイルチェア ブラックベース/ブラックシート/前傾チルト/高さ調整アーム/カーペット用BBキャスター Herman Mille…",
+      "name": "【即納在庫 | 人気のセイルチェア】ハーマンミラー セイルチェア ブラックベース/ブラックシート/前傾チルト/高さ調整アーム/カーペット用BB…",
       "shop_name": "アーロンチェア by THE CHAIR SHOP",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -4920,7 +4920,7 @@
     },
     {
       "item_code": "of9:10003001",
-      "name": "BLACK FRIDAY SALE ハーマンミラー セイルチェア Sayl Chair ブラック ホワイト フェザーグレー 前傾チルト フルア…",
+      "name": "BLACK FRIDAY SALE 25%OFF 【12年保証/即納】ハーマンミラー セイルチェア Sayl Chair ブラック ホワイト…",
       "shop_name": "WORKAHOLIC store",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -5668,7 +5668,7 @@
     },
     {
       "item_code": "biccamera:14758936",
-      "name": "NuPhy｜ニューフィ キーボード Gem80 US配列用 Obsidian Black g803kb [有線・ワイヤレス /英語配列 /メカ…",
+      "name": "NuPhy｜ニューフィ 【ベースのみ】キーボード Gem80 US配列用【ベアボーン（スイッチ・キーキャップなし）】 Obsidian Bla…",
       "shop_name": "楽天ビック(ビックカメラ×楽天)",
       "genre": "キーボード NuPhy",
       "category": "keyboard",
@@ -5827,7 +5827,7 @@
     },
     {
       "item_code": "of9:10007992",
-      "name": "メーカー在庫品 Steelcase ジェスチャー APモデル ウレタンキャスター(カーペット・堅床兼用)仕様 原則土日祝除く5〜10営業日で出…",
+      "name": "【1/4迄 Holiday Sale 20%OFF】メーカー在庫品 Steelcase ジェスチャー APモデル ウレタンキャスター(カーペッ…",
       "shop_name": "WORKAHOLIC store",
       "genre": "チェア",
       "category": "chair",
@@ -6014,7 +6014,7 @@
     },
     {
       "item_code": "of9:10007991",
-      "name": "メーカー在庫品 Steelcase リープV2 APモデル ウレタンキャスター(カーペット・堅床兼用)仕様 原則土日祝除く5〜10営業日で出荷…",
+      "name": "【11/30迄 BLACK FRIDAY SALE 25%OFF】メーカー在庫品 Steelcase リープV2 APモデル ウレタンキャスタ…",
       "shop_name": "WORKAHOLIC store",
       "genre": "チェア スチールケース",
       "category": "chair",
@@ -7136,7 +7136,7 @@
     },
     {
       "item_code": "logicool:10000779",
-      "name": "ロジクール MX MASTER 3S Bluetooth Edition アドバンスド ワイヤレス マウス MX2300CRda 静音 無線…",
+      "name": "【SALE】【新製品】ロジクール MX MASTER 3S Bluetooth Edition アドバンスド ワイヤレス マウス MX2300…",
       "shop_name": "ロジクール 公式ストア",
       "genre": "マウス・トラックボール",
       "category": "mouse",
@@ -8023,7 +8023,7 @@
     },
     {
       "item_code": "logicool:10000778",
-      "name": "ロジクール MX MASTER 3S Bluetooth Edition アドバンスド ワイヤレス マウス MX2300CR 静音 無線 Lo…",
+      "name": "【新製品】ロジクール MX MASTER 3S Bluetooth Edition アドバンスド ワイヤレス マウス MX2300CR 静音…",
       "shop_name": "ロジクール 公式ストア",
       "genre": "マウス・キーボード ロジクール MX",
       "category": "keyboard",
@@ -8325,7 +8325,7 @@
     },
     {
       "item_code": "biccamera:14758935",
-      "name": "NuPhy｜ニューフィ キーボード Gem80 US配列用 Airy Lilac g803kl [有線・ワイヤレス /英語配列 /メカニカル]",
+      "name": "NuPhy｜ニューフィ 【ベースのみ】キーボード Gem80 US配列用【ベアボーン（スイッチ・キーキャップなし）】 Airy Lilac g…",
       "shop_name": "楽天ビック(ビックカメラ×楽天)",
       "genre": "キーボード NuPhy",
       "category": "keyboard",
@@ -8476,7 +8476,7 @@
     },
     {
       "item_code": "useful-store:10017651",
-      "name": "1000円OFF 机上台 モニタースタンド 木製 モニター台 机上 キーボード収納 天然木材 パソコンデスク PC台 ノートパソコンデスク 液…",
+      "name": "1000円OFFクーポン 机上台 モニタースタンド 木製 モニター台 机上 キーボード収納 天然木材 パソコンデスク PC台 ノートパソコンデ…",
       "shop_name": "useful-store楽天市場店",
       "genre": "無垢材のモニター台",
       "category": "keyboard",
@@ -8615,7 +8615,7 @@
     },
     {
       "item_code": "useful-store:10001840",
-      "name": "1000円OFF モニタースタンド モニター台 木製 モニター台 机上台 モニタースタンド 1段階 キーボード収納 ウォールナット ダークブラ…",
+      "name": "1000円OFFクーポン モニタースタンド モニター台 木製 モニター台 机上台 モニタースタンド 1段階 キーボード収納 ウォールナット ダ…",
       "shop_name": "useful-store楽天市場店",
       "genre": "無垢材のモニター台",
       "category": "keyboard",
@@ -8762,7 +8762,7 @@
     },
     {
       "item_code": "holosbird-goods1:10082034",
-      "name": "1000円OFF モニタースタンド モニター台 天然木 北欧 卓上収納 木製品 木製 パソコンラック 無垢材 頑丈 おしゃれ モニターラック…",
+      "name": "1000円OFFクーポン モニタースタンド モニター台 天然木 北欧 卓上収納 木製品 木製 パソコンラック 無垢材 頑丈 おしゃれ モニター…",
       "shop_name": "Holosbirdgoods1",
       "genre": "無垢材のモニター台",
       "category": "keyboard",
@@ -8949,7 +8949,7 @@
     },
     {
       "item_code": "useful-store:10005007",
-      "name": "1000円OFF パソコン台 木製 モニター台 ノートパソコンデスク 液晶モニター台 テレワーク 木製 pcスタンド モニタースタンド 無垢材…",
+      "name": "1000円OFFクーポン パソコン台 木製 モニター台 ノートパソコンデスク 液晶モニター台 テレワーク 木製 pcスタンド モニタースタンド…",
       "shop_name": "useful-store楽天市場店",
       "genre": "無垢材のモニター台",
       "category": "keyboard",
@@ -9096,7 +9096,7 @@
     },
     {
       "item_code": "fah1:10006678",
-      "name": "1000円OFF PCモニタースタンド 収納ラック 木製 pcデスク 天然木材 ウォールナット PCデスク パソコンデスク ロータイプ デスク…",
+      "name": "1000円OFFクーポン PCモニタースタンド 収納ラック 木製 pcデスク 天然木材 ウォールナット PCデスク パソコンデスク ロータイプ…",
       "shop_name": "KOTO COCHI",
       "genre": "無垢材のモニター台",
       "category": "monitor",
@@ -9243,7 +9243,7 @@
     },
     {
       "item_code": "useful-store:10008447",
-      "name": "1000円OFF PCモニタースタンド 収納ラック 木製 pcデスク 天然木材 ウォールナット PCデスク パソコンデスク ロータイプ デスク…",
+      "name": "1000円OFFクーポン PCモニタースタンド 収納ラック 木製 pcデスク 天然木材 ウォールナット PCデスク パソコンデスク ロータイプ…",
       "shop_name": "useful-store楽天市場店",
       "genre": "無垢材のモニター台",
       "category": "monitor",
@@ -9537,7 +9537,7 @@
     },
     {
       "item_code": "fah1:10016233",
-      "name": "1000円OFF PCモニタースタンド 収納ラック 木製 pcデスク 天然木材 ウォールナット PCデスク パソコンデスク ロータイプ デスク…",
+      "name": "1000円OFFクーポン PCモニタースタンド 収納ラック 木製 pcデスク 天然木材 ウォールナット PCデスク パソコンデスク ロータイプ…",
       "shop_name": "KOTO COCHI",
       "genre": "無垢材のモニター台",
       "category": "monitor",
@@ -9684,7 +9684,7 @@
     },
     {
       "item_code": "torimashouten:10067920",
-      "name": "東プレ REALFORCE SA R2 テンキーレス 静音/APC機能付き 日本語 静電容量無接点方式 USB 荷重30g 昇華印刷(墨) か…",
+      "name": "【中古】東プレ REALFORCE SA R2 テンキーレス 静音/APC機能付き 日本語 静電容量無接点方式 USB 荷重30g 昇華印刷(…",
       "shop_name": "とりま商店",
       "genre": "キーボード REALFORCE",
       "category": "keyboard",
@@ -10232,7 +10232,7 @@
     },
     {
       "item_code": "hauteproduit:10224621",
-      "name": "PFU キーボード HHKB Professional HYBRID Type-S 英語配列／白",
+      "name": "【中古】 PFU キーボード HHKB Professional HYBRID Type-S 英語配列／白",
       "shop_name": "Haute Produit",
       "genre": "キーボード HHKB",
       "category": "keyboard",
@@ -10383,7 +10383,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009301",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ カーボンフレーム サテンカーボンベース DC1キャスター ［AER1B…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ カーボンフレーム サテンカーボンベース DC1キャス…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -10570,7 +10570,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009304",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ ミネラルフレーム ダークミネラルベース BBキャスター ［AER1B2…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ ミネラルフレーム ダークミネラルベース BBキャスタ…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -10757,7 +10757,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009294",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Aサイズ グラファイトフレーム グラファイトベース DC1キャスター ［AER1…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Aサイズ グラファイトフレーム グラファイトベース DC1キャ…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -10944,7 +10944,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009295",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ グラファイトフレーム グラファイトベース DC1キャスター ［AER1…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ グラファイトフレーム グラファイトベース DC1キャ…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -11131,7 +11131,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009296",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Cサイズ グラファイトフレーム グラファイトベース DC1キャスター ［AER1…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Cサイズ グラファイトフレーム グラファイトベース DC1キャ…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -11318,7 +11318,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009291",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Aサイズ グラファイトフレーム グラファイトベース BBキャスター ［AER1A…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Aサイズ グラファイトフレーム グラファイトベース BBキャス…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -11505,7 +11505,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009292",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ グラファイトフレーム グラファイトベース BBキャスター ［AER1B…",
+      "name": "【値上げ直前25%OFF最終セール】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Bサイズ グラファイトフレーム グラファイト…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -11692,7 +11692,7 @@
     },
     {
       "item_code": "vanilla-kagu:10009293",
-      "name": "アーロンチェア リマスタード ポスチャーフィットSLフル装備 Cサイズ グラファイトフレーム グラファイトベース BBキャスター ［AER1C…",
+      "name": "【在庫有/短納期】アーロンチェア リマスタード ポスチャーフィットSLフル装備 Cサイズ グラファイトフレーム グラファイトベース BBキャス…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -11879,7 +11879,7 @@
     },
     {
       "item_code": "sbd-next:10000496",
-      "name": "ハーマンミラー セイルチェア 高さ調節アーム 奥行調節シート 前傾チルト機能付き フォグベース ホワイトフレーム カーペット用BBキャスター…",
+      "name": "【即納在庫有】ハーマンミラー セイルチェア 高さ調節アーム 奥行調節シート 前傾チルト機能付き フォグベース ホワイトフレーム カーペット用B…",
       "shop_name": "アーロンチェアの庄文堂",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -12066,7 +12066,7 @@
     },
     {
       "item_code": "vanilla-kagu:10011319",
-      "name": "セイルチェア フォグベース／フォグハイトアジャスタブルアーム／スタジオホワイトサスペンション／フェザーグレーシート［AS1YA23HA N2…",
+      "name": "【最短翌日お届け/在庫有り】セイルチェア フォグベース／フォグハイトアジャスタブルアーム／スタジオホワイトサスペンション／フェザーグレーシート…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -12253,7 +12253,7 @@
     },
     {
       "item_code": "sbd-next:10000562",
-      "name": "ハーマンミラー セイルチェア 高さ調節アーム 奥行調節シート 前傾チルト機能付き ブラックベース ブラックフレーム カーペット用BBキャスター…",
+      "name": "【即納在庫有】ハーマンミラー セイルチェア 高さ調節アーム 奥行調節シート 前傾チルト機能付き ブラックベース ブラックフレーム カーペット用…",
       "shop_name": "アーロンチェアの庄文堂",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -12380,7 +12380,7 @@
     },
     {
       "item_code": "vanilla-kagu:10001948",
-      "name": "セイルチェア ブラックベース／ブラックハイトアジャスタブルアーム／ブラックサスペンション／ブラックシート［AS1YA23HA N2 BK BB…",
+      "name": "【期間限定29,150円引き＆最短翌日お届け】セイルチェア ブラックベース／ブラックハイトアジャスタブルアーム／ブラックサスペンション／ブラッ…",
       "shop_name": "アーロンチェア by vanilla",
       "genre": "チェア ハーマンミラー",
       "category": "chair",
@@ -12908,7 +12908,7 @@
     },
     {
       "item_code": "kitcut:10144144",
-      "name": "Keychron キークロン V3 Max メカニカルキーボード 80% 日本語配列(JIS) ホットスワップ対応 QMK/VIA対応 RGB…",
+      "name": "【期間限定セール〜12/7まで】Keychron キークロン V3 Max メカニカルキーボード 80% 日本語配列(JIS) ホットスワップ…",
       "shop_name": "Apple専門店 キットカット",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -13308,7 +13308,7 @@
     },
     {
       "item_code": "kitcut:10141330",
-      "name": "Keychron キークロン K2 HE スペシャルエディション 磁気式ゲーミングキーボード 75% 日本語配列(JIS) ホットスワップ対応…",
+      "name": "【期間限定セール〜12/7まで】Keychron キークロン K2 HE スペシャルエディション 磁気式ゲーミングキーボード 75% 日本語配…",
       "shop_name": "Apple専門店 キットカット",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -13658,7 +13658,7 @@
     },
     {
       "item_code": "kitcut-ps:10140678",
-      "name": "Keychron K10 Max QMK Mac英語配列 有線 / Bluetooth ワイヤレス両対応 テンキー付き ホットスワップ 赤軸…",
+      "name": "【セール★】 Keychron K10 Max QMK 100% Mac英語配列 有線 / Bluetooth ワイヤレス両対応 テンキー付き…",
       "shop_name": "Premium Selection 楽天市場店",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -13833,7 +13833,7 @@
     },
     {
       "item_code": "kitcut-ps:10141158",
-      "name": "Keychron K10 Max QMK Mac日本語配列 有線 / Bluetooth ワイヤレス両対応 テンキー付き ホットスワップ 赤軸…",
+      "name": "【セール★】 Keychron K10 Max QMK 100% Mac日本語配列 有線 / Bluetooth ワイヤレス両対応 テンキー付…",
       "shop_name": "Premium Selection 楽天市場店",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -14020,7 +14020,7 @@
     },
     {
       "item_code": "kitcut:10141426",
-      "name": "Keychron キークロン K10 Max メカニカルキーボード 日本語配列(JIS) ホットスワップ対応 QMK対応 バナナ軸 ホワイトL…",
+      "name": "Keychron キークロン K10 Max メカニカルキーボード 100% 日本語配列(JIS) ホットスワップ対応 QMK対応 バナナ軸…",
       "shop_name": "Apple専門店 キットカット",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -14111,7 +14111,7 @@
     },
     {
       "item_code": "kitcut-ps:10143257",
-      "name": "Keychron K4 Max QMK 96% Mac日本語配列 有線 / Bluetooth 5.1 / 2.4GHz ワイヤレス両対応 テ…",
+      "name": "【大セール開催中!★〜12/7まで】 Keychron K4 Max QMK 96% Mac日本語配列 有線 / Bluetooth 5.1…",
       "shop_name": "Premium Selection 楽天市場店",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -14298,7 +14298,7 @@
     },
     {
       "item_code": "kitcut-ps:10143745",
-      "name": "Keychron K5 Max QMK/VIA Mac日本語配列 有線 / Bluetooth 5.1 / 2.4GHz ワイヤレス両対応 フ…",
+      "name": "【大セール開催中!★〜12/7まで】 Keychron K5 Max QMK/VIA 100% Mac日本語配列 有線 / Bluetooth…",
       "shop_name": "Premium Selection 楽天市場店",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -14469,7 +14469,7 @@
     },
     {
       "item_code": "kitcut:10144077",
-      "name": "Keychron キークロン K5 Max メカニカルキーボード 日本語配列(JIS) 薄型 QMK/VIA対応 ホワイトLED Blueto…",
+      "name": "【期間限定セール〜12/7まで】Keychron キークロン K5 Max メカニカルキーボード 100% 日本語配列(JIS) 薄型 QMK…",
       "shop_name": "Apple専門店 キットカット",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -14656,7 +14656,7 @@
     },
     {
       "item_code": "kitcut-ps:10143725",
-      "name": "Keychron K1 Max QMK/VIA Mac日本語配列 有線 / Bluetooth 5.1 / 2.4GHz ワイヤレス両対応 テ…",
+      "name": "【大セール開催中!★〜12/7まで】 Keychron K1 Max QMK/VIA Mac日本語配列 有線 / Bluetooth 5.1…",
       "shop_name": "Premium Selection 楽天市場店",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -14787,7 +14787,7 @@
     },
     {
       "item_code": "kitcut:10144050",
-      "name": "Keychron キークロン K1 Max メカニカルキーボード 80% 日本語配列(JIS) かななし 薄型 QMK/VIA対応 赤軸 ホワ…",
+      "name": "【期間限定セール〜12/7まで】Keychron キークロン K1 Max メカニカルキーボード 80% 日本語配列(JIS) かななし 薄型…",
       "shop_name": "Apple専門店 キットカット",
       "genre": "キーボード Keychron",
       "category": "keyboard",
@@ -15228,7 +15228,7 @@
     },
     {
       "item_code": "happylifestyleshop:10131163",
-      "name": "☆ Logicool ロジクール ワイヤレスマウス MX2300B 910-006586 グラファイト 右利き 更に割引",
+      "name": "☆ Logicool ロジクール ワイヤレスマウス MX2300B 910-006586 グラファイト 右利き 送料無料 更に割引クーポン【超…",
       "shop_name": "ハッピーライフスタイルショップ",
       "genre": "マウス・キーボード ロジクール MX",
       "category": "keyboard",
@@ -15741,7 +15741,7 @@
     },
     {
       "item_code": "sproutsllc:10112544",
-      "name": "エルゴトロン LX モニターアーム 34インチ対応 デスクマウント ブラック 国内正規品 ERGOTRON 45-241-224",
+      "name": "エルゴトロン LX モニターアーム 【10年付】34インチ対応 デスクマウント ブラック 国内正規品 ERGOTRON 45-241-224",
       "shop_name": "スプラウツLLC 楽天市場店",
       "genre": "モニターアーム エルゴトロン",
       "category": "monitor",
@@ -15796,7 +15796,7 @@
     },
     {
       "item_code": "torimashouten:10132870",
-      "name": "ベンキュージャパン BenQ EW3280U 4K エンターテインメントモニター (32インチ/4K/IPS/DisplayHDR400/HD…",
+      "name": "【中古】ベンキュージャパン BenQ EW3280U 4K エンターテインメントモニター (32インチ/4K/IPS/DisplayHDR40…",
       "shop_name": "とりま商店",
       "genre": "モニター BenQ 4K",
       "category": "monitor",
@@ -15962,7 +15962,7 @@
     },
     {
       "item_code": "harison-r:10005373",
-      "name": "BenQ ScreenBar Plus モニター掛け式ライト スクリーンバー プラス デスクライト ベンキュー モニターライト 卓上コントロー…",
+      "name": "【中古 動作確認済】 BenQ ScreenBar Plus モニター掛け式ライト スクリーンバー プラス デスクライト ベンキュー モニター…",
       "shop_name": "中古ゲーム&家電類取扱店ハリソン",
       "genre": "モニターライト BenQ",
       "category": "monitor",
@@ -17090,7 +17090,7 @@
     },
     {
       "item_code": "pcexpress-mobile:10578239",
-      "name": "BenQ ScreenBar スクリーンバー モニター掛け式ライト/ USBライト/ ディスプレイライト/ 自動調光/ 省スペース/ 高演色性…",
+      "name": "【在庫目安:あり】【送料無料】BenQ ScreenBar スクリーンバー モニター掛け式ライト/ USBライト/ ディスプレイライト/ 自動…",
       "shop_name": "デジタル百貨店PodPark楽天市場店",
       "genre": "モニターライト BenQ",
       "category": "monitor",
@@ -20065,7 +20065,7 @@
     },
     {
       "item_code": "digimart-shop:10006167",
-      "name": "ロジテック LOGITECH MOUSE MX Anywhere 3S MX1800GR マウス [グラファイト] #910-006938 ロ…",
+      "name": "【送料無料】ロジテック LOGITECH MOUSE MX Anywhere 3S MX1800GR マウス [グラファイト] #910-00…",
       "shop_name": "カメラ・レンズ・家電のDigiMart",
       "genre": "マウス・キーボード ロジクール MX",
       "category": "keyboard",
@@ -20252,7 +20252,7 @@
     },
     {
       "item_code": "musou-furniture:10000126",
-      "name": "MUSOU FURNITURE プレースマット 本ヌメ革 おしゃれ 北欧 レザー 革製 北欧 楕円型 マット ランチョンマット デスクマット…",
+      "name": "MUSOU FURNITURE【本革・日本製】プレースマット 本ヌメ革 おしゃれ 北欧 レザー 革製 北欧 楕円型 マット ランチョンマット…",
       "shop_name": "MUSOU FURNITURE 楽天市場店",
       "genre": "本革デスクマット",
       "category": "mouse",
@@ -21586,7 +21586,7 @@
     },
     {
       "item_code": "omatsuri-life2:10220522",
-      "name": "エルゴトロン LX デスクマウント モニターアーム アルミニウム 45-241-026",
+      "name": "【中古】エルゴトロン LX デスクマウント モニターアーム アルミニウム 45-241-026",
       "shop_name": "オマツリライフ別館",
       "genre": "モニターアーム エルゴトロン",
       "category": "monitor",
@@ -21780,7 +21780,7 @@
     },
     {
       "item_code": "janpara:10910765",
-      "name": "Logicool MX MECHANICAL MINI for Mac Minimalist Wireless Illuminated Key…",
+      "name": "【中古】Logicool MX MECHANICAL MINI for Mac Minimalist Wireless Illuminated…",
       "shop_name": "じゃんぱら楽天市場店",
       "genre": "マウス・キーボード ロジクール MX",
       "category": "keyboard",
@@ -21839,7 +21839,7 @@
     },
     {
       "item_code": "torimashouten:10132245",
-      "name": "東プレ REALFORCE SA for Mac キーボード ブラック R2SA-JP3M-BK",
+      "name": "【中古】東プレ REALFORCE SA for Mac キーボード ブラック R2SA-JP3M-BK",
       "shop_name": "とりま商店",
       "genre": "キーボード REALFORCE",
       "category": "keyboard",
@@ -22498,7 +22498,7 @@
     },
     {
       "item_code": "auc-worldichi:10013718",
-      "name": "SONY ソニー ワイヤレスヘッドフォン WH-1000XM5 ブラック",
+      "name": "【新品】SONY ソニー ワイヤレスヘッドフォン WH-1000XM5 ブラック",
       "shop_name": "電子問屋ワールドいち",
       "genre": "ヘッドホン ノイズキャンセリング",
       "category": "audio",
@@ -22677,7 +22677,7 @@
     },
     {
       "item_code": "sokutei:10131163",
-      "name": "SONY ソニー ワイヤレス ヘッドホン ノイズキャンセリング ハイレゾ WH-1000XM5 BM ブラック お祝い ギフト R-LOGI",
+      "name": "SONY ソニー ワイヤレス ヘッドホン ノイズキャンセリング ハイレゾ WH-1000XM5 BM ブラック お祝い ギフト 【ラッピング対…",
       "shop_name": "MoriMoriStore(測定の森)",
       "genre": "ヘッドホン ノイズキャンセリング",
       "category": "audio",
@@ -22837,7 +22837,7 @@
   "watch_rebound": [
     {
       "item_code": "logicool:10000684",
-      "name": "ロジクール ワイヤレスマウス トラックボール MX ERGO S 無線 静音 Bluetooth & Logi Bolt 8ボタン USB-C…",
+      "name": "【SALE】ロジクール ワイヤレスマウス トラックボール MX ERGO S 無線 静音 Bluetooth & Logi Bolt 8ボタン…",
       "shop_name": "ロジクール 公式ストア",
       "genre": "マウス・トラックボール",
       "category": "mouse",
@@ -23772,7 +23772,7 @@
     },
     {
       "item_code": "logicool:10000777",
-      "name": "ロジクール MX MASTER 4 アドバンスド ワイヤレス マウス MX2400GRda 触覚フィードバック 静音 無線 Logi Bolt…",
+      "name": "【SALE】【新製品】ロジクール MX MASTER 4 アドバンスド ワイヤレス マウス MX2400GRda 触覚フィードバック 静音 無…",
       "shop_name": "ロジクール 公式ストア",
       "genre": "マウス・キーボード ロジクール MX",
       "category": "keyboard",
@@ -24333,7 +24333,7 @@
     },
     {
       "item_code": "pfudirect:10000710",
-      "name": "HHKB Professional HYBRID Type-S 日本語配列／墨 Bluetooth ワイヤレス キーボード USB 無線/有線…",
+      "name": "【キャンペーン中】HHKB Professional HYBRID Type-S 日本語配列／墨 Bluetooth ワイヤレス キーボード…",
       "shop_name": "PFUダイレクト楽天市場店",
       "genre": "キーボード HHKB",
       "category": "keyboard",
@@ -25268,7 +25268,7 @@
     },
     {
       "item_code": "pfudirect:10000709",
-      "name": "HHKB Professional HYBRID Type-S 日本語配列／白 Bluetooth ワイヤレス キーボード USB 無線/有線…",
+      "name": "【キャンペーン中】HHKB Professional HYBRID Type-S 日本語配列／白 Bluetooth ワイヤレス キーボード…",
       "shop_name": "PFUダイレクト楽天市場店",
       "genre": "キーボード HHKB",
       "category": "keyboard",
@@ -25829,7 +25829,7 @@
     },
     {
       "item_code": "pfudirect:10000926",
-      "name": "HHKB Professional HYBRID Type-S 日本語配列／雪 Bluetooth ワイヤレス キーボード USB 無線/有線…",
+      "name": "【キャンペーン中】HHKB Professional HYBRID Type-S 日本語配列／雪 Bluetooth ワイヤレス キーボード…",
       "shop_name": "PFUダイレクト楽天市場店",
       "genre": "キーボード HHKB",
       "category": "keyboard",
@@ -26573,7 +26573,7 @@
     },
     {
       "item_code": "torimashouten:10066475",
-      "name": "東プレ テンキー REALFORCE23UB USB 有線接続 静電容量無接点方式 ケーブル長/80cm カスタマイズ機能付(DIPスイッチ)…",
+      "name": "【中古】東プレ テンキー REALFORCE23UB USB 有線接続 静電容量無接点方式 ケーブル長/80cm カスタマイズ機能付(DIPス…",
       "shop_name": "とりま商店",
       "genre": "キーボード REALFORCE",
       "category": "keyboard",
