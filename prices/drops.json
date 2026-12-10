@@ -1,7 +1,7 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T12:28:49+09:00",
+  "generated_at": "2026-12-10T21:00:32+09:00",
   "as_of_date": "2026-12-10",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
@@ -17,7 +17,7 @@
     "rule": "観測点数3点以上・最新観測が直近3日以内・期間中央値比または初日比で5.0%以上低下"
   },
   "summary": {
-    "total_tracked_items": 197,
+    "total_tracked_items": 242,
     "true_price_drop_count": 10,
     "official_priority_drop_count": 8,
     "rebound_watch_count": 6
