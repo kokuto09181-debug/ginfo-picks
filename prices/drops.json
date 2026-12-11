@@ -1,7 +1,7 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T07:57:02+09:00",
+  "generated_at": "2026-12-11T18:30:55+09:00",
   "as_of_date": "2026-12-11",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
@@ -17,8 +17,8 @@
     "rule": "観測点数3点以上・最新観測が直近3日以内・期間中央値比または初日比で5.0%以上低下"
   },
   "summary": {
-    "total_tracked_items": 269,
-    "true_price_drop_count": 9,
+    "total_tracked_items": 356,
+    "true_price_drop_count": 10,
     "official_priority_drop_count": 7,
     "rebound_watch_count": 6
   },
@@ -1431,6 +1431,69 @@
         {
           "date": "2026-12-10",
           "price": 39600
+        }
+      ]
+    },
+    {
+      "item_code": "motteru:10000176",
+      "name": "MOTTERU (モッテル) 発火リスクほぼゼロ モバイルバッテリー 準固体モバイルバッテリー 超安全・長寿命 10,000mAh PD30W…",
+      "shop_name": "MOTTERU ダイレクト 楽天市場店",
+      "genre": "モバイルバッテリー",
+      "category": "other",
+      "is_official_priority_shop": false,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tzklo.mk75z83e.g00tzklo.mk76007d/_RTLink162168?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotteru%2Fmot-mbss10002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmotteru%2Fi%2F10000176%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/motteru/cabinet/shouhin/mot-mbss10002_thr01.jpg",
+      "record_period": {
+        "start_date": "2026-12-03",
+        "end_date": "2026-12-10",
+        "days": 8,
+        "observed_points": 8
+      },
+      "min_price": 4980,
+      "max_price": 7980,
+      "median_price": 4980,
+      "start_price": 7980,
+      "latest_price": 4980,
+      "diff_from_median": 0,
+      "pct_from_median": 0.0,
+      "diff_from_start": -3000,
+      "pct_from_start": -37.6,
+      "diff_from_prev": 0,
+      "is_at_period_low": true,
+      "trend_type": "sustained_drop",
+      "is_true_price_drop": true,
+      "snapshots": [
+        {
+          "date": "2026-12-03",
+          "price": 7980
+        },
+        {
+          "date": "2026-12-04",
+          "price": 4980
+        },
+        {
+          "date": "2026-12-05",
+          "price": 4980
+        },
+        {
+          "date": "2026-12-06",
+          "price": 4980
+        },
+        {
+          "date": "2026-12-07",
+          "price": 4980
+        },
+        {
+          "date": "2026-12-08",
+          "price": 4980
+        },
+        {
+          "date": "2026-12-09",
+          "price": 4980
+        },
+        {
+          "date": "2026-12-10",
+          "price": 4980
         }
       ]
     },
