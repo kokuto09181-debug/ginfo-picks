@@ -1,8 +1,8 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T07:09:51+09:00",
-  "as_of_date": "2026-12-17",
+  "generated_at": "2026-12-18T18:30:15+09:00",
+  "as_of_date": "2026-12-18",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
     "sampling_rule": "1商品・1日あたり1点（同日に複数回取得した場合は低い方の記録価格を採用）",
