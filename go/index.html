@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商品一覧 | Gadget Post</title>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#f2f4f1;color:#172820;font:16px/1.55 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:clamp(12px,4vw,40px)}
+header{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.1em;margin-bottom:16px}
+a{color:inherit;text-underline-offset:4px}
+article{display:grid;grid-template-columns:1fr 1.1fr;gap:24px;background:white;padding:24px;border-radius:20px;align-items:center}
+img{display:block;width:100%;height:auto;object-fit:contain;border-radius:8px}
+small{color:#52665c;font-size:12px}
+h1{font-size:clamp(21px,3vw,29px);line-height:1.3;margin:4px 0 10px}
+p{margin:6px 0}strong{font-size:26px;letter-spacing:-.03em}
+nav{display:flex;gap:8px;margin:12px 0 6px}
+nav a{flex:1;display:grid;place-items:center;min-height:50px;text-decoration:none;border-radius:10px;color:white;background:#ac1026;font-size:clamp(13px,3.8vw,16px);font-weight:700}
+nav a+a{background:#ffbf55;color:#1d2420}
+a:focus-visible{outline:3px solid #0670da;outline-offset:3px}
+nav a:hover{filter:brightness(.94)}
+@media(max-width:680px) and (orientation:portrait), (max-width:520px){
+article{grid-template-columns:1fr;padding:14px;gap:10px}
+img{height:clamp(112px,32svh,280px)}
+header{margin-bottom:10px}h1{margin:2px 0 5px}p{font-size:15px}
+}
+@media(max-height:620px){main{padding:8px}header{margin-bottom:4px}article{padding:10px;gap:8px}img{max-height:30svh}nav{margin:5px 0}p{margin:2px 0}h1{font-size:20px}}
+@media(orientation:landscape) and (max-height:490px){article{grid-template-columns:1fr 1.7fr}img{max-height:73svh}header{display:none}p{font-size:14px}nav a{min-height:44px}}</style>
+</head>
+<body>
+<main>
+<header><b>GADGET POST</b>DESK</header>
+<h1>商品一覧</h1>
+<article>
+<img alt="FlexiSpot CMP027 黒のメッシュトレーを天板の下にネジ固定した様子" src="https://thumbnail.image.rakuten.co.jp/@0_mall/loctek/cabinet/06363200/new-main/imgrc0175241973.jpg" width="1600" height="1600">
+<section>
+<small>G001　/　デスク下収納</small>
+<h2><a id="item" href="../p/G001/">FlexiSpot ケーブルトレー CMP027</a></h2>
+<p>電源タップと余ったコードを天板の下にまとめられる。</p>
+</section>
+</article>
+</main>
+<script>
+const q = new URLSearchParams(location.search);
+const src = ['ig','th','yts'].includes(q.get('src')) ? q.get('src') : 'site';
+const lid = q.get('lid') || '';
+const valid = /^[A-Za-z0-9_-]{1,64}$/.test(lid);
+const carry = new URLSearchParams();
+if (src !== 'site') carry.set('src', src);
+if (valid) carry.set('lid', lid);
+if (carry.size) document.getElementById('item').href = '../p/G001/?' + carry;
+</script>
+</body>
+</html>
