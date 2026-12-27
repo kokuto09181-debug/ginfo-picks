@@ -1,7 +1,7 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T18:30:25+09:00",
+  "generated_at": "2026-12-28T07:00:22+09:00",
   "as_of_date": "2026-12-27",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
@@ -18,12 +18,307 @@
   },
   "summary": {
     "total_tracked_items": 396,
-    "true_price_drop_count": 0,
-    "official_priority_drop_count": 0,
-    "rebound_watch_count": 15
+    "true_price_drop_count": 1,
+    "official_priority_drop_count": 1,
+    "rebound_watch_count": 14
   },
-  "threads_weekly_seed": [],
-  "drops": [],
+  "threads_weekly_seed": [
+    {
+      "item_code": "biccamera:14489550",
+      "name": "NuPhy｜ニューフィ キーボード Air75 V2(Moss・英語配列) ブラック ba75v2m [有線・ワイヤレス /英語配列 /メカニ…",
+      "shop_name": "楽天ビック(ビックカメラ×楽天)",
+      "category": "keyboard",
+      "latest_price": 20070,
+      "median_price": 21360,
+      "min_price": 19400,
+      "observed_period": "2026-10-26〜2026-12-27（62点）",
+      "fact_line": "NuPhy｜ニューフィ キーボード Air75 V2(Moss・英語配列) ブラック ba75v2m [有線・ワイヤレス /英語配列 /メカニ…（楽天ビック(ビックカメラ×楽天)）は 2026-12-27 時点で ¥20,070（期間中央値比 -6.0%・期間下限 ¥19,400）。",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.mk75z9e1.g00r7ldo.mk760ab0/_RTLink162168?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4570001393891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14489550%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f"
+    }
+  ],
+  "drops": [
+    {
+      "item_code": "biccamera:14489550",
+      "name": "NuPhy｜ニューフィ キーボード Air75 V2(Moss・英語配列) ブラック ba75v2m [有線・ワイヤレス /英語配列 /メカニ…",
+      "short_name": "NuPhy｜ニューフィ キーボード Air75 V2(Moss・英語配列) ブラック…",
+      "shop_name": "楽天ビック(ビックカメラ×楽天)",
+      "genre": "キーボード",
+      "category": "keyboard",
+      "is_official_priority_shop": true,
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.mk75z9e1.g00r7ldo.mk760ab0/_RTLink162168?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4570001393891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14489550%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/9147/00000012305929_a01.jpg",
+      "record_period": {
+        "start_date": "2026-10-26",
+        "end_date": "2026-12-27",
+        "days": 63,
+        "observed_points": 62
+      },
+      "min_price": 19400,
+      "max_price": 28380,
+      "median_price": 21360,
+      "start_price": 28380,
+      "latest_price": 20070,
+      "diff_from_median": -1290,
+      "pct_from_median": -6.0,
+      "diff_from_start": -8310,
+      "pct_from_start": -29.3,
+      "diff_from_prev": -1290,
+      "is_at_period_low": false,
+      "trend_type": "fresh_drop",
+      "is_true_price_drop": true,
+      "is_recent": true,
+      "snapshots": [
+        {
+          "date": "2026-10-26",
+          "price": 28380
+        },
+        {
+          "date": "2026-10-27",
+          "price": 28380
+        },
+        {
+          "date": "2026-10-28",
+          "price": 28380
+        },
+        {
+          "date": "2026-10-29",
+          "price": 28380
+        },
+        {
+          "date": "2026-10-30",
+          "price": 28380
+        },
+        {
+          "date": "2026-10-31",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-01",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-02",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-03",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-04",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-05",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-06",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-07",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-08",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-09",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-10",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-11",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-12",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-13",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-14",
+          "price": 28380
+        },
+        {
+          "date": "2026-11-15",
+          "price": 19400
+        },
+        {
+          "date": "2026-11-16",
+          "price": 19400
+        },
+        {
+          "date": "2026-11-17",
+          "price": 19400
+        },
+        {
+          "date": "2026-11-18",
+          "price": 19400
+        },
+        {
+          "date": "2026-11-19",
+          "price": 19400
+        },
+        {
+          "date": "2026-11-20",
+          "price": 19400
+        },
+        {
+          "date": "2026-11-21",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-22",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-23",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-24",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-25",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-26",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-27",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-28",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-29",
+          "price": 21360
+        },
+        {
+          "date": "2026-11-30",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-01",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-02",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-03",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-04",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-05",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-06",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-07",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-08",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-09",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-10",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-11",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-12",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-13",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-14",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-15",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-16",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-17",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-18",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-19",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-20",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-21",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-22",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-23",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-25",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-26",
+          "price": 21360
+        },
+        {
+          "date": "2026-12-27",
+          "price": 20070
+        }
+      ]
+    }
+  ],
   "watch_rebound": [
     {
       "item_code": "logicool:10000682",
@@ -1271,287 +1566,6 @@
         {
           "date": "2026-12-27",
           "price": 44000
-        }
-      ]
-    },
-    {
-      "item_code": "biccamera:14489550",
-      "name": "NuPhy｜ニューフィ キーボード Air75 V2(Moss・英語配列) ブラック ba75v2m [有線・ワイヤレス /英語配列 /メカニ…",
-      "short_name": "NuPhy｜ニューフィ キーボード Air75 V2(Moss・英語配列) ブラック…",
-      "shop_name": "楽天ビック(ビックカメラ×楽天)",
-      "genre": "キーボード",
-      "category": "keyboard",
-      "is_official_priority_shop": true,
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r7ldo.mk75z9e1.g00r7ldo.mk760ab0/_RTLink162168?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4570001393891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14489550%2F&rafcid=wsc_i_is_34825c78-eb41-4b7d-a0cf-10466126f41f",
-      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/9147/00000012305929_a01.jpg",
-      "record_period": {
-        "start_date": "2026-10-26",
-        "end_date": "2026-12-27",
-        "days": 63,
-        "observed_points": 62
-      },
-      "min_price": 19400,
-      "max_price": 28380,
-      "median_price": 21360,
-      "start_price": 28380,
-      "latest_price": 21360,
-      "diff_from_median": 0,
-      "pct_from_median": 0.0,
-      "diff_from_start": -7020,
-      "pct_from_start": -24.7,
-      "diff_from_prev": 0,
-      "is_at_period_low": false,
-      "trend_type": "rebound_watch",
-      "is_true_price_drop": false,
-      "is_recent": true,
-      "snapshots": [
-        {
-          "date": "2026-10-26",
-          "price": 28380
-        },
-        {
-          "date": "2026-10-27",
-          "price": 28380
-        },
-        {
-          "date": "2026-10-28",
-          "price": 28380
-        },
-        {
-          "date": "2026-10-29",
-          "price": 28380
-        },
-        {
-          "date": "2026-10-30",
-          "price": 28380
-        },
-        {
-          "date": "2026-10-31",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-01",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-02",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-03",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-04",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-05",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-06",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-07",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-08",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-09",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-10",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-11",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-12",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-13",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-14",
-          "price": 28380
-        },
-        {
-          "date": "2026-11-15",
-          "price": 19400
-        },
-        {
-          "date": "2026-11-16",
-          "price": 19400
-        },
-        {
-          "date": "2026-11-17",
-          "price": 19400
-        },
-        {
-          "date": "2026-11-18",
-          "price": 19400
-        },
-        {
-          "date": "2026-11-19",
-          "price": 19400
-        },
-        {
-          "date": "2026-11-20",
-          "price": 19400
-        },
-        {
-          "date": "2026-11-21",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-22",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-23",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-24",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-25",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-26",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-27",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-28",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-29",
-          "price": 21360
-        },
-        {
-          "date": "2026-11-30",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-01",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-02",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-03",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-04",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-05",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-06",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-07",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-08",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-09",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-10",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-11",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-12",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-13",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-14",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-15",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-16",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-17",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-18",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-19",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-20",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-21",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-22",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-23",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-25",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-26",
-          "price": 21360
-        },
-        {
-          "date": "2026-12-27",
-          "price": 21360
         }
       ]
     },
