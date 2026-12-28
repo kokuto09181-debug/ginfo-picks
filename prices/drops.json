@@ -1,14 +1,14 @@
 {
   "brand_id": "price_site",
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T07:00:22+09:00",
-  "as_of_date": "2026-12-27",
+  "generated_at": "2026-12-28T18:30:14+09:00",
+  "as_of_date": "2026-12-28",
   "measurement_conditions": {
     "source": "楽天市場APIにより日次自動記録した税込販売価格ログ（data/strata.db / price_history）",
     "sampling_rule": "1商品・1日あたり1点（同日に複数回取得した場合は低い方の記録価格を採用）",
     "exclusions": "送料・ポイント還元・割引特典・在庫変動は集計対象外",
     "verification_note": "記載価格は各記録日時点の数値です。最新の販売価格・送料・在庫・仕様は各商品ページで確認してください。",
-    "period": "2026-10-26〜2026-12-27"
+    "period": "2026-10-26〜2026-12-28"
   },
   "drop_criteria": {
     "min_observed_days": 3,
